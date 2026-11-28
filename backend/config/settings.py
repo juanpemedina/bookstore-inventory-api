@@ -135,3 +135,15 @@ MAILERS = {
         'BACKEND': 'django.core.mail.backends.console.EmailBackend',
     },
 }
+
+
+LOCAL_CURRENCY = "VES"
+DEFAULT_EXCHANGE_RATE = 928.55
+EXCHANGE_API_URL = "https://api.exchangerate-api.com/v4/latest/USD"
+
+REST_FRAMEWORK = {
+    "DEFAULT_PAGINATION_CLASS": "books.pagination.BookPagination",
+    "PAGE_SIZE": 10,
+    "COERCE_DECIMAL_TO_STRING": False,
+    "EXCEPTION_HANDLER": "books.exceptions.api_exception_handler",  # nueva
+}
