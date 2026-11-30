@@ -1,0 +1,6 @@
+$kind: collection
+description: Ejecuta las carpetas en orden. La primera petición guarda book_id e isbn.
+variables:
+  base_url: http://localhost:8000
+  book_id: "1"
+  isbn: "9788437604947"
