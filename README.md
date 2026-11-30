@@ -10,7 +10,6 @@ Sistema de gestión de inventario para una cadena de librerías: una API REST en
 - [Backend](#backend)
 - [Ejemplos de uso de los endpoints](#ejemplos-de-uso-de-los-endpoints)
 - [Frontend](#frontend)
-- [Postman](#postman)
 
 ## Tecnologías
 
